@@ -1,75 +1,41 @@
-# Hi, I'm Lethabo 👋
+# 👋 Hi, I'm Lethabo Makola!
 
-### Full-Stack Developer | Backend Enthusiast | Problem Solver
+### 💡 Who I Am
+I'm a **Full-Stack Developer** with a background in IT Systems Support and a strong interest in backend engineering, software architecture, and building practical software solutions.
 
-I'm a software developer interested in building practical, scalable software solutions. My experience spans full-stack development, IT systems support, database-driven applications, and business process automation.
+I enjoy solving problems, exploring new technologies, and turning ideas into functional applications. I'm particularly interested in how software, data, and technology can solve real-world business challenges.
 
-I enjoy working across the stack, but I'm particularly drawn to backend engineering, system architecture, data management, and understanding how software systems fit together.
+### 🛠️ What Tools I Use
 
-- 🔭 Currently building web applications and business-oriented software solutions.
-- 🌱 Exploring cloud technologies, software architecture, and scalable backend systems.
-- 💻 Interested in fintech, SaaS, automation, and developer tools.
-- 🎯 Focused on becoming a stronger software engineer through continuous learning and building.
+**💻 Languages**
+- C# | TypeScript | JavaScript | SQL
 
----
+**🎨 Frontend Development**
+- React | Next.js | Blazor | Tailwind CSS | HTML | CSS
 
-### 🛠️ Tech Stack
+**⚙️ Backend Development**
+- .NET | Node.js | Firebase | REST APIs
 
-**Languages**
-- C#
-- TypeScript
-- JavaScript
-- SQL
+**🗄️ Databases**
+- PostgreSQL | Firebase/Firestore | Supabase | Prisma
 
-**Frontend**
-- React
-- Next.js
-- Blazor
-- HTML & CSS
-- Tailwind CSS
+**🔧 Development Tools & Platforms**
+- Git | GitHub | Visual Studio | VS Code | Vercel
 
-**Backend & Databases**
-- .NET
-- Node.js
-- Firebase
-- PostgreSQL
-- Prisma
-- Supabase
+### 🚀 What I Work On
+- 🌐 Full-stack web application development.
+- ⚙️ Backend systems, APIs, and database architecture.
+- 🏢 Business process automation and management systems.
+- 📊 Data-driven applications and system integrations.
+- ☁️ Exploring cloud technologies and scalable infrastructure.
+- 💳 Interested in fintech, SaaS, and emerging technologies.
 
-**Tools & Platforms**
-- Git & GitHub
-- Visual Studio
-- VS Code
-- Vercel
-- Firebase
+### 📬 How to Reach Me
+
+- 💼 **LinkedIn:** [Lethabo Makola](https://www.linkedin.com/in/lethabo-makola-133569334/)
+- 🐙 **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
 
 ---
 
-### 🚀 Projects & Interests
+⭐ *Building, learning, and solving problems through code.*
 
-I'm particularly interested in developing software that solves real-world problems.
-
-Some areas I enjoy working in:
-
-- **Business Systems:** Stock management, workflow automation, and operational software.
-- **Web Applications:** Full-stack applications with modern frontend and backend technologies.
-- **Data & Systems:** Database design, integrations, and information management.
-- **Fintech:** Exploring technology-driven financial solutions.
-
----
-
-### 📚 Beyond Coding
-
-I'm also interested in mathematics, computer science, entrepreneurship, literature, and the intersection between technology and business.
-
-I believe good software engineering is as much about understanding problems as it is about writing code.
-
----
-
-### 📫 Connect
-
-- LinkedIn: [@Lethabo Makola]([https://github.com/YOUR_USERNAME](https://www.linkedin.com/in/lethabo-makola-133569334))
-
----
-
-*"Build things that solve problems. Understand the systems behind them. Keep learning."*
